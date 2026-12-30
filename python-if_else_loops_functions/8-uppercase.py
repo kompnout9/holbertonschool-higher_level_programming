@@ -1,8 +1,16 @@
 #!/usr/bin/python3
 
 def uppercase(c):
+    word = []
     for i in c:
-        if ord(i) != 32:
-            print("{}".format(chr(ord(i) - 32)), end="")
+        x = i
+        if ord(x) == 32:
+            x = " "
+        elif ord(x) >= 97 and ord(x) <= 122:
+            x = chr(ord(x)-32)
+        elif ord(x) >= 65 and ord(x) <= 90:
+            x = chr(ord(x))
         else:
-            print(" ", end="")
+            x = ""
+        word.append(x)
+    print("".join(word))
