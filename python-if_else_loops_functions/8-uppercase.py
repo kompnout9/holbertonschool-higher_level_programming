@@ -13,4 +13,5 @@ def uppercase(c):
         else:
             x = ""
         word.append(x)
-    print("".join(word))
+    word = "".join(word)
+    print("{}".format(word))
