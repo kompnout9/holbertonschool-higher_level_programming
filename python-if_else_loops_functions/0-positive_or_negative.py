@@ -8,4 +8,3 @@ elif number < 0:
     print(number, "is negative", end="\n")
 else:
     print(number, "is zero", end="\n")
-    
