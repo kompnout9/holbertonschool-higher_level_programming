@@ -6,3 +6,4 @@ def uppercase(c):
             print("{}".format(chr(ord(i) - 32)), end="")
         else:
             print(" ", end="")
+    print()
